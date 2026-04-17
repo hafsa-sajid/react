@@ -1,0 +1,43 @@
+/* Poore switch ka bahar wala hissa */
+.toggle-switch {
+  width: 100px;
+  height: 50px;
+  border-radius: 50px;
+  background-color: #ccc; /* Default (Off) color grey */
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* Color change hone ki animation */
+}
+
+/* Jab switch ON ho to background green ho jaye */
+.toggle-switch.on {
+  background-color: #4caf50;
+}
+
+/* Jab switch OFF ho to background red ya grey rahe */
+.toggle-switch.off {
+  background-color: #f44336;
+}
+
+/* Safed circle (Gola) */
+.switch-circle {
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border-radius: 50%;
+  transition: transform 0.3s ease; /* Hilne ki animation */
+}
+
+/* Jab switch ON ho to circle ko right side move kar dein */
+.toggle-switch.on .switch-circle {
+  transform: translateX(50px);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
